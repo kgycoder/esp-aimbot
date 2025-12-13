@@ -1,3 +1,4 @@
+--KS SCRIPT--
 --esp,aimbot
 --[[
     에임봇 및 ESP (Highlight) 기능이 통합된 로컬 스크립트입니다.
@@ -170,5 +171,6 @@ LocalPlayer.CharacterAdded:Connect(function(character)
         end
     end
 end)
+
 
 warn("Aimbot and ESP initialized. Press 5 to toggle Aimbot (Current: " .. (is_aimbot_active and "ON" or "OFF") .. ")")
